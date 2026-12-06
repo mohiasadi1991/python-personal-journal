@@ -1,5 +1,5 @@
 import json
-from pathlib import Path
+from pathlib import Pat
 from datetime import datetime
 
 FILE = Path("journal.json")
